@@ -1,0 +1,6 @@
+Hello, Rust!
+Appended line!
+
+Appended line!
+
+Appended line!
