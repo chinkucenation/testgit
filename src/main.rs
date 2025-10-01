@@ -63,5 +63,5 @@ trait Animal {
 
 
 let x = vec![1,2,3].len() == 0;
-
-
+let x = vec![1,2,3].len() == 0;
+let x = vec![1,2,3].len() == 0;
